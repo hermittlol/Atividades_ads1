@@ -1,0 +1,45 @@
+Item 1: Perfil do Desenvolvedor
+
+Tags obrigatórias: <p>, <b>, <i>, <hr>, <a>
+Descrição da tarefa:
+
+1- Escrever um parágrafo (<p>) com o nome do aluno em negrito (<b>) e a ocupação ou curso em itálico (<i>).
+
+2- Adicionar uma linha horizontal (<hr>) para separar o texto do rodapé.
+
+3- Adicionar um parágrafo (<p>) contendo um link (<a href="..." target="_blank">) para o GitHub ou LinkedIn.
+
+
+Item 2: Lista de Materiais e Passo a Passo
+
+Tags obrigatórias: <p>, <b>, <ul>, <hr>, <ol>
+Descrição da tarefa:
+
+
+1- Criar um parágrafo (<p>) introdutório destacando em negrito (<b>) o tema da lista.
+2- Montar uma lista não ordenada (<ul>) com pelo menos 3 itens ou ferramentas necessárias.
+3- Colocar uma linha divisor (<hr>).
+4- Criar uma lista ordenada (<ol>) com pelo menos 3 etapas numeradas explicando como concluir o processo.
+
+
+Item 3: Card de Exibição de Produto
+
+Tags obrigatórias: <img>, <p>, <i>, <hr>, <button>
+Descrição da tarefa:
+
+
+1- Inserir uma imagem (<img src="..." alt="...">) de um produto ou ilustração.
+2- Adicionar um parágrafo (<p>) com a descrição do produto contendo um aviso ou detalhe em itálico (<i>).
+3- Inserir uma linha separadora (<hr>).
+4- Adicionar um botão de ação (<button>) com o texto "Comprar Agora" ou "Adicionar ao Carrinho".
+
+
+Item 4: Banner Promocional / Interativo
+Tags obrigatórias: <p>, <b>, <i>, <button>, <a>
+Descrição da tarefa:
+
+1- Um parágrafo (<p>) com um comunicado contendo título em negrito (<b>) e mensagem complementar em itálico (<i>).
+
+2- Um botão simples (<button>) com o texto "Confirmar Leitura".
+
+3- Um link (<a href="...">) posicionado abaixo para direcionar o usuário a uma página de ajuda ou termos.
